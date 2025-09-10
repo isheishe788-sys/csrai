@@ -1,0 +1,12 @@
+{
+    "AZURE_OPENAI_ENDPOINT": "https://isheishe788-0201-resource.cognitiveservices.azure.com/",
+    "AZURE_OPENAI_REALTIME_DEPLOYMENT": "gpt-4o-mini-realtime-preview",
+    "AZURE_OPENAI_REALTIME_VOICE_CHOICE": "alloy",
+    "AZURE_OPENAI_API_KEY": "9NX1KdfXU5ccfwSoUhkXa8bGSFUbFtsnE3s5tYgJCRdcQDTWV9RmJQQJ99BIACHYHv6XJ3w3AAAAACOGzq5x",
+    "AZURE_SEARCH_ENDPOINT": "https://ai-search-rag411.search.windows.net",
+    "AZURE_SEARCH_INDEX": "rag-1757344641294",
+    "AZURE_SEARCH_API_KEY": "cig4CWRHyjXnu0nEBUofJdnYEs1pbKEPjzfI7fCIqWAzSeCdUZhh",
+    "api_key": "CXK0WCq86mbGWlUlwcG4m1e813rnyGvf1XPtO6XGHwL0ZLqr9sdEJQQJ99BIACYeBjFXJ3w3AAAYACOGEF7P",
+    "region": "eastus"
+  }
+  

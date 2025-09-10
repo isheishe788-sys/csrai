@@ -3,10 +3,16 @@ import { useTranslation } from "react-i18next";
 
 type Properties = {
     isRecording: boolean;
+    isRinging?: boolean;
 };
 
-export default function StatusMessage({ isRecording }: Properties) {
+export default function StatusMessage({ isRecording, isRinging }: Properties) {
     const { t } = useTranslation();
+    
+    if (isRinging) {
+        return <p className="text mb-4 mt-6">Ringing...</p>;
+    }
+    
     if (!isRecording) {
         return <p className="text mb-4 mt-6">{t("status.notRecordingMessage")}</p>;
     }

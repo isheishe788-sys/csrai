@@ -22,6 +22,11 @@ export default defineConfig({
                 target: "ws://localhost:8765",
                 ws: true,
                 rewriteWsOrigin: true
+            },
+            "/transcribe/ws": {
+                target: "ws://localhost:8765",
+                ws: true,
+                rewriteWsOrigin: true
             }
         }
     }

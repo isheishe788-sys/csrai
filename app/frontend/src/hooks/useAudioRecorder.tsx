@@ -5,9 +5,10 @@ const BUFFER_SIZE = 4800;
 
 type Parameters = {
     onAudioRecorded: (base64: string) => void;
+    onTranscriptionAudio?: (base64: string) => void;
 };
 
-export default function useAudioRecorder({ onAudioRecorded }: Parameters) {
+export default function useAudioRecorder({ onAudioRecorded, onTranscriptionAudio }: Parameters) {
     const audioRecorder = useRef<Recorder>();
 
     let buffer = new Uint8Array();
@@ -30,7 +31,18 @@ export default function useAudioRecorder({ onAudioRecorded }: Parameters) {
             const regularArray = String.fromCharCode(...toSend);
             const base64 = btoa(regularArray);
 
+            console.log("🎤 Audio data processed, sending to both services, chunk size:", base64.length);
+
+            // Send to GPT-4o realtime API
             onAudioRecorded(base64);
+            
+            // Also send to transcription service if callback provided
+            if (onTranscriptionAudio) {
+                console.log("📤 Sending audio to transcription service");
+                onTranscriptionAudio(base64);
+            } else {
+                console.warn("⚠️ No transcription callback provided");
+            }
         }
     };
 

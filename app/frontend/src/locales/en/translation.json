@@ -4,7 +4,9 @@
         "footer": "Built with Azure AI Search + Azure OpenAI",
         "stopRecording": "Stop recording",
         "startRecording": "Start recording",
-        "stopConversation": "Stop conversation"
+        "stopConversation": "Stop conversation",
+        "call": "Call",
+        "endCall": "End Call"
     },
     "status": {
         "notRecordingMessage": "Ask anything about Contoso employee benefits",
